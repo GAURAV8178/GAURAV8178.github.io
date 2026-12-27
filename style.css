@@ -108,3 +108,6 @@ section h2 {
 #contact a {
   color: #22d3ee;
 }
+html {
+  scroll-behavior: smooth;
+}
