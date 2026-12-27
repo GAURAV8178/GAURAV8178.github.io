@@ -57,3 +57,19 @@ nav a:hover {
   background: #22d3ee;
   color: #0b1020;
 }
+section:not(#hero) {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin: 0 0 1.5rem;
+  color: #22d3ee;
+}
+
+#about p {
+  line-height: 1.7;
+  color: #cbd5e1;
+}
