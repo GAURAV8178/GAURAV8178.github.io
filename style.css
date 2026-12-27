@@ -73,3 +73,24 @@ section h2 {
   line-height: 1.7;
   color: #cbd5e1;
 }
+.project {
+  background: #111a33;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.project:hover {
+  border-color: #22d3ee;
+}
+
+.project h3 {
+  margin-top: 0;
+}
+
+.project a {
+  color: #22d3ee;
+  font-weight: 600;
+}
