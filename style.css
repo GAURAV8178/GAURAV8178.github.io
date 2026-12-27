@@ -128,3 +128,13 @@ footer {
   border-top: 1px solid #1e293b;
   color: #64748b;
 }
+header {
+  position: sticky;
+  top: 0;
+  background: #0b1020;
+  z-index: 10;
+}
+
+section {
+  scroll-margin-top: 5rem;
+}
