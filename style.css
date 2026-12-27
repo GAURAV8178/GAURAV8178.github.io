@@ -138,3 +138,8 @@ header {
 section {
   scroll-margin-top: 5rem;
 }
+a:focus-visible {
+  outline: 3px solid #22d3ee;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
