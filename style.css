@@ -111,3 +111,14 @@ section h2 {
 html {
   scroll-behavior: smooth;
 }
+@media (max-width: 480px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  #hero {
+    padding: 4rem 1rem;
+  }
+}
