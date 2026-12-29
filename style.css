@@ -176,3 +176,18 @@ body {
   line-height: 1.65;
   background: radial-gradient(circle at 80% 0, #2a1656 0, transparent 40rem), var(--bg);
 }
+nav {
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+nav .logo {
+  margin-right: auto;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.logo span {
+  color: var(--accent);
+}
