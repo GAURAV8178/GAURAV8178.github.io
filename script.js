@@ -10,3 +10,20 @@ if (typed && !reduceMotion) {
     typed.textContent = words[index];
   }, 2000);
 }
+const links = document.querySelectorAll('nav a[href^="#"]:not(.logo)');
+const sections = document.querySelectorAll("main section");
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      links.forEach((link) => {
+        const isCurrent = link.getAttribute("href") === `#${entry.target.id}`;
+        link.classList.toggle("active", isCurrent);
+      });
+    });
+  },
+  { rootMargin: "-40% 0px -55% 0px" }
+);
+
+sections.forEach((section) => observer.observe(section));

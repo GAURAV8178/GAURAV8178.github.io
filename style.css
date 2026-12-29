@@ -259,3 +259,6 @@ nav .logo {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+nav a.active {
+  color: #22d3ee;
+}
