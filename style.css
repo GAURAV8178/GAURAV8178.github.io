@@ -231,3 +231,31 @@ nav .logo {
     transform: none;
   }
 }
+#hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+#hero .buttons {
+  justify-content: flex-start;
+}
+
+.code {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.5rem;
+  overflow-x: auto;
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  #hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
