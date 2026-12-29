@@ -287,3 +287,11 @@ nav a.active {
   font: inherit;
   cursor: pointer;
 }
+.project-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
