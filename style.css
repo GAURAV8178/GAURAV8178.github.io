@@ -164,3 +164,15 @@ a:focus-visible {
     transform: none;
   }
 }
+:root {
+  --bg: #0b1020;
+  --card: #121a33;
+  --line: #24304f;
+  --accent: #22d3ee;
+  --accent-2: #a855f7;
+}
+
+body {
+  line-height: 1.65;
+  background: radial-gradient(circle at 80% 0, #2a1656 0, transparent 40rem), var(--bg);
+}
