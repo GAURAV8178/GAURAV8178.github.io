@@ -35,3 +35,14 @@ function updateToTop() {
 
 window.addEventListener("scroll", updateToTop);
 updateToTop();
+const copyButton = document.querySelector("#copy-email");
+
+copyButton.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText("gauravu374@gmail.com");
+    copyButton.textContent = "Copied!";
+  } catch {
+    copyButton.textContent = "Couldn't copy";
+  }
+  setTimeout(() => (copyButton.textContent = "Copy email"), 2000);
+});
