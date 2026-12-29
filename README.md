@@ -6,10 +6,14 @@ My personal portfolio website, showing my projects, skills and achievements.
 
 ## Built with
 - HTML
-- CSS (Flexbox and media queries)
+- CSS (Grid, Flexbox and media queries)
+- JavaScript
 - GitHub Pages for hosting
 
 ## Features
 - Responsive layout for small screens
-- Sticky navigation with smooth scrolling
+- Sticky navigation that highlights the current section
+- Rotating text in the hero section
+- Back to top button
+- Copy email button
 - Visible focus outlines for keyboard users
