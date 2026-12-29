@@ -262,3 +262,19 @@ nav .logo {
 nav a.active {
   color: #22d3ee;
 }
+.to-top {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: #22d3ee;
+  color: #0b1020;
+  font-weight: 700;
+  text-decoration: none;
+  visibility: hidden;
+}
+
+.to-top.show {
+  visibility: visible;
+}

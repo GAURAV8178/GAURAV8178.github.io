@@ -27,3 +27,11 @@ const observer = new IntersectionObserver(
 );
 
 sections.forEach((section) => observer.observe(section));
+const toTop = document.querySelector(".to-top");
+
+function updateToTop() {
+  toTop.classList.toggle("show", window.scrollY > 400);
+}
+
+window.addEventListener("scroll", updateToTop);
+updateToTop();
