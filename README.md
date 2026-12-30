@@ -17,3 +17,6 @@ My personal portfolio website, showing my projects, skills and achievements.
 - Back to top button
 - Copy email button
 - Visible focus outlines for keyboard users
+- Project screenshots with a fade-in effect
+- Scroll progress bar
+- Skip to content link
