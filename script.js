@@ -68,3 +68,4 @@ function updateProgress() {
 window.addEventListener("scroll", updateProgress);
 window.addEventListener("resize", updateProgress);
 updateProgress();
+document.querySelector("#year").textContent = new Date().getFullYear();
