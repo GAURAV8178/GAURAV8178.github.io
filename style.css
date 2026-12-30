@@ -318,3 +318,12 @@ nav a.active {
 .skip-link:focus {
   top: 1rem;
 }
+#progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: #22d3ee;
+  z-index: 15;
+}

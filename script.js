@@ -57,3 +57,14 @@ const fadeObserver = new IntersectionObserver((entries) => {
 });
 
 cards.forEach((card) => fadeObserver.observe(card));
+const progress = document.querySelector("#progress");
+
+function updateProgress() {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const percent = max > 0 ? (window.scrollY / max) * 100 : 0;
+  progress.style.width = `${percent}%`;
+}
+
+window.addEventListener("scroll", updateProgress);
+window.addEventListener("resize", updateProgress);
+updateProgress();
