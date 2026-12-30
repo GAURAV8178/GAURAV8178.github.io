@@ -46,3 +46,14 @@ copyButton.addEventListener("click", async () => {
   }
   setTimeout(() => (copyButton.textContent = "Copy email"), 2000);
 });
+const cards = document.querySelectorAll(".project");
+
+const fadeObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add("fade-in");
+    fadeObserver.unobserve(entry.target);
+  });
+});
+
+cards.forEach((card) => fadeObserver.observe(card));
