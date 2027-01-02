@@ -351,3 +351,12 @@ body {
   opacity: 1;
   transform: none;
 }
+details {
+  margin: 1rem 0;
+}
+
+summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600;
+}
