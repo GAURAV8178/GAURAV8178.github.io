@@ -327,3 +327,17 @@ nav a.active {
   background: #22d3ee;
   z-index: 15;
 }
+@media (min-width: 900px) {
+  #hero {
+    max-width: 1150px;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+}
+#hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  line-height: 1.2;
+}
+
+body {
+  background-attachment: fixed;
+}
